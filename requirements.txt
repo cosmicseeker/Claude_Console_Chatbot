@@ -1,0 +1,7 @@
+# Claude Console Chatbot - Python dependencies (see README.md for setup)
+
+# The Agent SDK (ships with a bundled Claude Code binary on most platforms).
+claude-agent-sdk>=0.2.140
+
+# Loads ANTHROPIC_API_KEY from .env - the SDK does not read .env by itself.
+python-dotenv>=1.0.0
